@@ -1,0 +1,49 @@
+Phishing Email Header Analysis Report
+====================================
+
+Email Subject: Internship & Training Program for University Students – Limited Seats Available
+Sender: Corizo Upskilling <corizoupskilling@knowledgechakra.com>
+Recipient: Prajwal Pemmaiah <PRAJUPEMMAIAH989@gmail.com>
+Received by: aritraadak140@gmail.com
+
+Key Header Findings
+-------------------
+
+1. Delivered-To and Received:
+   - The email was delivered to a Gmail account after passing through multiple servers.
+   - Looked up sender IP (209.85.220.65) and mail server (mail-sor-f65.google.com), appears legitimate for Google [web:10][web:11].
+
+2. Authentication Results:
+   - SPF: pass (domain of corizoupskilling@knowledgechakra.com is authorized)
+   - DKIM: pass (email signed and verified)
+   - DMARC: pass (domain policy is REJECT, but passed authentication)
+   - No obvious signs of spoofing in the authentication [web:10][web:11][web:12].
+
+3. Return-Path:
+   - Matches actual sender: <corizoupskilling@knowledgechakra.com>.
+
+4. Subject and Content:
+   - The subject promotes an internship and training offer with limited seats, referral code, and discount [web:13][web:14].
+   - Contains links to external forms for registration.
+   - Uses urgency ("Limited Seats Available") and offers rewards (certificates).
+
+5. Message-ID and Routing:
+   - Unique Message-ID, not generic or repeated.
+   - "Received" lines show email originated from Google infrastructure.
+
+6. No Obvious Spoofing Indicators:
+   - Authentication passes and headers indicate legitimate infrastructure.
+   - Email may still be considered suspicious due to unsolicited offer and external registration form, common phishing traits.
+
+Red Flags in the Email Content
+------------------------------
+- Promises of certificates and internship with major companies used to attract recipients.
+- Urgent call to action and use of referral codes.
+- External Google Form link for registration (possible data harvesting).
+- Generic greeting ("Hey Student") instead of personalization.
+- Email not directly from an educational or government domain [web:13][web:14][web:16].
+
+Summary
+-------
+While header authentication records (SPF, DKIM, DMARC) are valid, the email content raises suspicion due to unsolicited offers, generic greetings, and external registration links. Always verify the legitimacy of such offers with official sources. Do not share personal information or click on links without confirming authenticity [web:11][web:14][web:16].
+

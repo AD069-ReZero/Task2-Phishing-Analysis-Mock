@@ -1,0 +1,11 @@
+From: "Microsoft 365 Support" <support@office-365-notifications[.]com>
+To: john[.]doe@mybusiness[.]com
+Subject: Security alert
+Date: Wed, 22 Oct 2025 10:05:00 +0000
+Message-ID: <20251022-100500-support@office-365-notifications.com>
+Return-Path: <support@office-365-notifications[.]com>
+Received: from unknown [100.200.50.10] by mail.fakehost.com
+Authentication-Results: spf=fail smtp.mailfrom=office-365-notifications[.]com; dkim=none;
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+X-Originating-IP: [100.200.50.10]
